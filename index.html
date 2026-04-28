@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Budgetly App Prototype</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="brand">Budgetly</div>
+      <div class="header-actions">
+        <button id="menuToggle" class="button button-secondary">Menu</button>
+        <a href="#auth-splash" class="button">Open App</a>
+      </div>
+    </header>
+
+    <div class="app-body">
+      <aside class="side-menu" id="sideMenu">
+        <div class="menu-group">
+          <div class="menu-title">AUTH & ONBOARDING</div>
+          <a href="#auth-splash">Splash</a>
+          <a href="#auth-onboarding-predict">Onboarding: Predict</a>
+          <a href="#auth-onboarding-protect">Onboarding: Protect</a>
+          <a href="#auth-onboarding-prosper">Onboarding: Prosper</a>
+          <a href="#auth-welcome">Welcome</a>
+          <a href="#auth-signup">Sign Up</a>
+          <a href="#auth-login">Login</a>
+          <a href="#auth-forgot-password">Forgot Password</a>
+        </div>
+
+        <div class="menu-group">
+          <div class="menu-title">PERMISSIONS & SCANNING</div>
+          <a href="#permission-access">Permission</a>
+          <a href="#scanning-progress">Smart Scanning</a>
+          <a href="#financial-setup">Financial Setup</a>
+        </div>
+
+        <div class="menu-group">
+          <div class="menu-title">HOME DASHBOARD</div>
+          <a href="#home-default">Home Default</a>
+          <a href="#home-all-clear">All Clear</a>
+          <a href="#home-empty">Empty State</a>
+          <a href="#home-loading">Loading</a>
+          <a href="#home-offline">Offline</a>
+        </div>
+
+        <div class="menu-group">
+          <div class="menu-title">ALERTS & NOTIFICATIONS</div>
+          <a href="#alert-detail">Alert Detail</a>
+          <a href="#cancel-subscription-modal">Cancel Subscription</a>
+          <a href="#snooze-modal">Snooze 24h</a>
+          <a href="#cancel-success">Cancel Success</a>
+          <a href="#notification-center">Notification Center</a>
+          <a href="#notification-detail">Notification Detail</a>
+        </div>
+
+        <div class="menu-group">
+          <div class="menu-title">TRANSACTIONS</div>
+          <a href="#transaction-list">Transaction List</a>
+          <a href="#transaction-detail">Transaction Detail</a>
+          <a href="#transaction-edit">Edit / Categorize</a>
+          <a href="#transaction-voice-entry">Voice Entry</a>
+          <a href="#transaction-auto-logged">Auto Logged</a>
+        </div>
+
+        <div class="menu-group">
+          <div class="menu-title">AI & SIMULATOR</div>
+          <a href="#ai-chat">AI Chat</a>
+          <a href="#ai-prompts">Suggested Prompts</a>
+          <a href="#ai-insights">AI Insights</a>
+          <a href="#weekly-recap">Weekly Recap</a>
+          <a href="#whatif-input">What-If Input</a>
+          <a href="#simulation-result">Simulation Result</a>
+          <a href="#low-confidence-warning">Low Confidence</a>
+        </div>
+
+        <div class="menu-group">
+          <div class="menu-title">SUBSCRIPTIONS & INSTALLMENTS</div>
+          <a href="#subscriptions-list">Subscriptions List</a>
+          <a href="#subscription-detail">Subscription Detail</a>
+          <a href="#add-subscription">Add Subscription</a>
+          <a href="#installments-list">Installments List</a>
+          <a href="#installment-detail">Installment Detail</a>
+          <a href="#add-installment">Add Installment</a>
+          <a href="#popular-services">Popular Services</a>
+          <a href="#custom-installment">Custom Installment</a>
+        </div>
+
+        <div class="menu-group">
+          <div class="menu-title">WEALTH MANAGEMENT</div>
+          <a href="#wealth-dashboard">Wealth Dashboard</a>
+          <a href="#surplus-detective">Surplus Detective</a>
+          <a href="#savings-goals">Savings Goals</a>
+          <a href="#goal-detail">Goal Detail</a>
+          <a href="#create-goal">Create Goal</a>
+          <a href="#track-progress">Track Progress</a>
+          <a href="#budgets-list">Budgets List</a>
+          <a href="#budget-detail">Budget Detail</a>
+          <a href="#create-budget">Create Budget</a>
+          <a href="#investment-simulator">Investment Simulator</a>
+          <a href="#investment-result">Investment Result</a>
+        </div>
+
+        <div class="menu-group">
+          <div class="menu-title">INSIGHTS & TRENDS</div>
+          <a href="#insights-overview">Insights Overview</a>
+          <a href="#trends">Trends</a>
+          <a href="#weekly-digest">Weekly Digest</a>
+          <a href="#export-data">Export Data</a>
+        </div>
+
+        <div class="menu-group">
+          <div class="menu-title">SETTINGS & PRIVACY</div>
+          <a href="#settings-menu">Settings Menu</a>
+          <a href="#profile">Profile</a>
+          <a href="#privacy-trust">Privacy & Trust</a>
+          <a href="#permissions-settings">Permissions</a>
+          <a href="#notification-settings">Notification Settings</a>
+          <a href="#language-theme">Language / Theme</a>
+          <a href="#app-lock">App Lock</a>
+          <a href="#delete-account">Delete Account</a>
+          <a href="#account-deleted">Account Deleted</a>
+        </div>
+
+        <div class="menu-group">
+          <div class="menu-title">ACHIEVEMENTS & SECURITY</div>
+          <a href="#achievements">Achievements</a>
+          <a href="#achievement-unlocked">Achievement Unlocked</a>
+          <a href="#biometric-auth">Biometric Prompt</a>
+          <a href="#session-timeout">Session Timeout</a>
+          <a href="#relogin-required">Re-login Required</a>
+        </div>
+      </aside>
+
+      <main id="screenArea" class="screen-area"></main>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
